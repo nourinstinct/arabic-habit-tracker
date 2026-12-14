@@ -2,6 +2,8 @@
 
 A small, offline-first habit tracker for Arabic speakers. One HTML file, right-to-left, no build step, no dependencies, no analytics, no accounts.
 
+Live demo: https://nourinstinct.github.io/arabic-habit-tracker/ (add `?demo=1` to see it filled with sample data).
+
 ## What it does
 
 - **اليوم (Today):** today's habits as checkboxes, with a ring showing how much of the day is done and a strip of days to jump back and forth.
